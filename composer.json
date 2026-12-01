@@ -69,7 +69,8 @@
                 "fof/reactions",
                 "fof/upload",
                 "ianm/follow-users",
-                "fof/forum-widgets-core"
+                "fof/forum-widgets-core",
+                "fof/seo"
             ]
         }
     },
