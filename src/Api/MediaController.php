@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Media\FofBridge;
-use Ernestdefoe\Moments\Media\Giphy;
-use Ernestdefoe\Moments\Media\Uploader;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Media\FofBridge;
+use ErnestDefoe\Moments\Media\Giphy;
+use ErnestDefoe\Moments\Media\Uploader;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

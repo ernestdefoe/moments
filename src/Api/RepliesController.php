@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\JsonResponse;

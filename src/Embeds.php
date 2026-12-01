@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments;
+namespace ErnestDefoe\Moments;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Http\SlugManager;

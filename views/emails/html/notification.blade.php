@@ -7,6 +7,6 @@
     </x-slot:body>
 
     <x-slot:preview>
-        {!! resolve(\Ernestdefoe\Moments\Content::class)->render($blueprint->entry->content, $blueprint->entry) !!}
+        {!! resolve(\ErnestDefoe\Moments\Content::class)->render($blueprint->entry->content, $blueprint->entry) !!}
     </x-slot:preview>
 </x-mail::html.notification>

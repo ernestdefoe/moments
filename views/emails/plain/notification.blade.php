@@ -5,6 +5,6 @@
 '{url}' => $url->to('forum')->route('moments.show', ['id' => $blueprint->entry->id]),
 ]) !!}
 
-{!! resolve(\Ernestdefoe\Moments\Content::class)->plain($blueprint->entry->content) !!}
+{!! resolve(\ErnestDefoe\Moments\Content::class)->plain($blueprint->entry->content) !!}
 </x-slot:body>
 </x-mail::plain.notification>

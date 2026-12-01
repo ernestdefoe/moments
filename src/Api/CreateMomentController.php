@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Presenter;
-use Ernestdefoe\Moments\Visibility;
-use Ernestdefoe\Moments\Writer;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Presenter;
+use ErnestDefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Writer;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;
 

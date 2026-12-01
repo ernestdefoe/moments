@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Follows;
-use Ernestdefoe\Moments\Media\FofBridge;
-use Ernestdefoe\Moments\Media\Giphy;
-use Ernestdefoe\Moments\Reactions;
-use Ernestdefoe\Moments\Settings;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Follows;
+use ErnestDefoe\Moments\Media\FofBridge;
+use ErnestDefoe\Moments\Media\Giphy;
+use ErnestDefoe\Moments\Reactions;
+use ErnestDefoe\Moments\Settings;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;

@@ -11,16 +11,16 @@
  * there and not missed when it isn't.
  */
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Api;
-use Ernestdefoe\Moments\Console\PruneCommand;
-use Ernestdefoe\Moments\Content\MomentDocument;
-use Ernestdefoe\Moments\Entry;
-use Ernestdefoe\Moments\Media\Storage;
-use Ernestdefoe\Moments\Notification;
-use Ernestdefoe\Moments\Seo\MomentPage;
-use Ernestdefoe\Moments\Throttle;
-use Ernestdefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Api;
+use ErnestDefoe\Moments\Console\PruneCommand;
+use ErnestDefoe\Moments\Content\MomentDocument;
+use ErnestDefoe\Moments\Entry;
+use ErnestDefoe\Moments\Media\Storage;
+use ErnestDefoe\Moments\Notification;
+use ErnestDefoe\Moments\Seo\MomentPage;
+use ErnestDefoe\Moments\Throttle;
+use ErnestDefoe\Moments\Visibility;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema;

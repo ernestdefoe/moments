@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Moments\Notification;
+namespace ErnestDefoe\Moments\Notification;
 
-use Ernestdefoe\Moments\Entry;
+use ErnestDefoe\Moments\Entry;
 use Flarum\Database\AbstractModel;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\Notification\AlertableInterface;

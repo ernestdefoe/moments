@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration\api;
+namespace ErnestDefoe\Moments\Tests\integration\api;
 
-use Ernestdefoe\Moments\Entry;
-use Ernestdefoe\Moments\Tests\integration\MomentsTestCase;
+use ErnestDefoe\Moments\Entry;
+use ErnestDefoe\Moments\Tests\integration\MomentsTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /** Nested replies, threads, sorting, counts, reposts and reactions. */

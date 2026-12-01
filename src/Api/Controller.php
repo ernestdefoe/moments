@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Entry;
-use Ernestdefoe\Moments\Presenter;
-use Ernestdefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Entry;
+use ErnestDefoe\Moments\Presenter;
+use ErnestDefoe\Moments\Visibility;
 use Flarum\Http\RequestUtil;
 use Flarum\User\Exception\NotAuthenticatedException;
 use Flarum\User\Exception\PermissionDeniedException;

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Moments;
+namespace ErnestDefoe\Moments;
 
-use Ernestdefoe\Moments\Notification\MomentMentionedBlueprint;
-use Ernestdefoe\Moments\Notification\MomentReactedBlueprint;
-use Ernestdefoe\Moments\Notification\MomentRepliedBlueprint;
-use Ernestdefoe\Moments\Notification\MomentRepostedBlueprint;
+use ErnestDefoe\Moments\Notification\MomentMentionedBlueprint;
+use ErnestDefoe\Moments\Notification\MomentReactedBlueprint;
+use ErnestDefoe\Moments\Notification\MomentRepliedBlueprint;
+use ErnestDefoe\Moments\Notification\MomentRepostedBlueprint;
 use Flarum\Notification\Notification;
 use Flarum\Notification\NotificationSyncer;
 use Flarum\User\User;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Moments;
+namespace ErnestDefoe\Moments;
 
 use Carbon\Carbon;
-use Ernestdefoe\Moments\Media\Storage;
+use ErnestDefoe\Moments\Media\Storage;
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\User\Exception\PermissionDeniedException;

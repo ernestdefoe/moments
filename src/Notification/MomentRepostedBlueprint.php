@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments\Notification;
+namespace ErnestDefoe\Moments\Notification;
 
 class MomentRepostedBlueprint extends MomentBlueprint
 {

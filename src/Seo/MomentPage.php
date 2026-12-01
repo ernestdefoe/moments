@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Moments\Seo;
+namespace ErnestDefoe\Moments\Seo;
 
-use Ernestdefoe\Moments\Content;
-use Ernestdefoe\Moments\Content\MomentDocument;
-use Ernestdefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Content;
+use ErnestDefoe\Moments\Content\MomentDocument;
+use ErnestDefoe\Moments\Visibility;
 use Flarum\Http\UrlGenerator;
 use FoF\Seo\Page\PageDriverInterface;
 use FoF\Seo\SeoProperties;

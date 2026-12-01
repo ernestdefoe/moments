@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments;
+namespace ErnestDefoe\Moments;
 
 use Carbon\Carbon;
 use Flarum\Http\RequestUtil;

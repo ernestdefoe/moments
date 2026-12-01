@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments\Media;
+namespace ErnestDefoe\Moments\Media;
 
 use Illuminate\Contracts\Filesystem\Cloud;
 use Illuminate\Contracts\Filesystem\Factory;

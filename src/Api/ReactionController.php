@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Presenter;
-use Ernestdefoe\Moments\Reactions;
-use Ernestdefoe\Moments\Visibility;
-use Ernestdefoe\Moments\Writer;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Presenter;
+use ErnestDefoe\Moments\Reactions;
+use ErnestDefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Writer;
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\User\Exception\PermissionDeniedException;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments\Media;
+namespace ErnestDefoe\Moments\Media;
 
 /**
  * What an uploaded file really is, from its first bytes — never from its

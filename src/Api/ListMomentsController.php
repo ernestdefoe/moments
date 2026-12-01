@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api;
+namespace ErnestDefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Feed;
-use Ernestdefoe\Moments\Presenter;
-use Ernestdefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Access;
+use ErnestDefoe\Moments\Feed;
+use ErnestDefoe\Moments\Presenter;
+use ErnestDefoe\Moments\Visibility;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

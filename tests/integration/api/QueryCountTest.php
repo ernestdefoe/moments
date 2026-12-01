@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration\api;
+namespace ErnestDefoe\Moments\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Moments\Tests\integration\MomentsTestCase;
+use ErnestDefoe\Moments\Tests\integration\MomentsTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /**

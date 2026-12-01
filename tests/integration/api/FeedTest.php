@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration\api;
+namespace ErnestDefoe\Moments\Tests\integration\api;
 
-use Ernestdefoe\Moments\Tests\integration\MomentsTestCase;
+use ErnestDefoe\Moments\Tests\integration\MomentsTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /** Feeds, cursor paging, the polling endpoint, search and topics. */

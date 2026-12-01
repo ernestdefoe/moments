@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration\api;
+namespace ErnestDefoe\Moments\Tests\integration\api;
 
-use Ernestdefoe\Moments\Entry;
+use ErnestDefoe\Moments\Entry;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;
 use PHPUnit\Framework\Attributes\Test;

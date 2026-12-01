@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Moments\Api\Resource;
+namespace ErnestDefoe\Moments\Api\Resource;
 
-use Ernestdefoe\Moments\Content;
-use Ernestdefoe\Moments\Entry;
-use Ernestdefoe\Moments\Visibility;
+use ErnestDefoe\Moments\Content;
+use ErnestDefoe\Moments\Entry;
+use ErnestDefoe\Moments\Visibility;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;
 use Illuminate\Database\Eloquent\Builder;

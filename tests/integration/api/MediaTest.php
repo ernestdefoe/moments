@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration\api;
+namespace ErnestDefoe\Moments\Tests\integration\api;
 
-use Ernestdefoe\Moments\Media;
-use Ernestdefoe\Moments\Tests\integration\MomentsTestCase;
+use ErnestDefoe\Moments\Media;
+use ErnestDefoe\Moments\Tests\integration\MomentsTestCase;
 use Laminas\Diactoros\Stream;
 use Laminas\Diactoros\UploadedFile;
 use PHPUnit\Framework\Attributes\Test;
@@ -158,7 +158,7 @@ class MediaTest extends MomentsTestCase
         $upload = $this->json($this->upload(2, $this->png(), 'a.png'))['data'];
         $id = $this->create(2, ['content' => 'bye', 'media' => [$upload['id']]]);
         $path = Media::query()->find($upload['id'])->path;
-        $disk = $this->app()->getContainer()->make(\Ernestdefoe\Moments\Media\Storage::class)->disk();
+        $disk = $this->app()->getContainer()->make(\ErnestDefoe\Moments\Media\Storage::class)->disk();
 
         $this->assertTrue($disk->exists($path));
         $this->send($this->request('DELETE', "/api/moments/$id", ['authenticatedAs' => 2]));

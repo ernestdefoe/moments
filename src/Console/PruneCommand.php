@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Moments\Console;
+namespace ErnestDefoe\Moments\Console;
 
 use Carbon\Carbon;
-use Ernestdefoe\Moments\Media;
-use Ernestdefoe\Moments\Media\Storage;
+use ErnestDefoe\Moments\Media;
+use ErnestDefoe\Moments\Media\Storage;
 use Flarum\Console\AbstractCommand;
 
 /**

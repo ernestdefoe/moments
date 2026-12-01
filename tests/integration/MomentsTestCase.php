@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments\Tests\integration;
+namespace ErnestDefoe\Moments\Tests\integration;
 
 use Flarum\Group\Group;
 use Flarum\Testing\integration\TestCase;

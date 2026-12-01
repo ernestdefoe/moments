@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Moments\Media;
+namespace ErnestDefoe\Moments\Media;
 
 use Carbon\Carbon;
-use Ernestdefoe\Moments\Media;
-use Ernestdefoe\Moments\Settings;
+use ErnestDefoe\Moments\Media;
+use ErnestDefoe\Moments\Settings;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;

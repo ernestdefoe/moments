@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Moments;
+namespace ErnestDefoe\Moments;
 
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;
