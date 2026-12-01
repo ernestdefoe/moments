@@ -2,14 +2,13 @@
 
 namespace Ernestdefoe\Moments\Api;
 
-use Ernestdefoe\Moments\Entry;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;
 
 /**
- * GET /api/moments/{id}/replies?sort=recent|top&page[after]=CURSOR
+ * GET /api/moments/{id}/replies?sort=recent|top&page[after]=CURSOR.
  *
  * Twenty top-level replies at a time with every reply beneath them, each
  * through the privacy rule (a reply carries its moment's privacy, and the

@@ -79,7 +79,7 @@ class FeedTest extends MomentsTestCase
     #[Test]
     public function topics_ignore_code_and_numbers_and_recount_on_edit(): void
     {
-        $id = $this->create(2, ['content' => "#one and #two but not `#code` or #123 or C#"]);
+        $id = $this->create(2, ['content' => '#one and #two but not `#code` or #123 or C#']);
 
         $keys = array_column($this->json($this->get('/api/moments-topics', 4))['data'], 'key');
         sort($keys);

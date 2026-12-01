@@ -23,7 +23,7 @@ class QueryCountTest extends MomentsTestCase
         $ids = [];
         for ($i = 1; $i <= 20; $i++) {
             $ids[$i] = $id = $this->create($users[$i % 4], [
-                'content' => "Moment $i with #topic$i, thanks @normal and @follower, see http://localhost/moments/".($ids[1] ?? 1)." and http://localhost/u/stranger",
+                'content' => "Moment $i with #topic$i, thanks @normal and @follower, see http://localhost/moments/".($ids[1] ?? 1).' and http://localhost/u/stranger',
             ]);
             $db->table('moments_media')->insert([
                 ['entry_id' => $id, 'user_id' => $users[$i % 4], 'kind' => 'image', 'source' => 'local', 'url' => "http://localhost/assets/moments/a$i.webp", 'position' => 0, 'created_at' => $now],

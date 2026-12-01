@@ -74,7 +74,7 @@ class PermissionsTest extends MomentsTestCase
 
         $this->assertSame(201, $this->send($this->request('POST', '/api/moments-media', ['authenticatedAs' => 3, 'json' => $gif]))->getStatusCode());
         // Only GIPHY's own media hosts, over https.
-        foreach (['http://media.giphy.com/media/abc/giphy.gif', 'https://evil.example/media/abc/giphy.gif', 'https://media.giphy.com.evil.example/media/abc/giphy.gif', "javascript:alert(1)//media.giphy.com/media/a/b.gif"] as $url) {
+        foreach (['http://media.giphy.com/media/abc/giphy.gif', 'https://evil.example/media/abc/giphy.gif', 'https://media.giphy.com.evil.example/media/abc/giphy.gif', 'javascript:alert(1)//media.giphy.com/media/a/b.gif'] as $url) {
             $this->assertSame(422, $this->send($this->request('POST', '/api/moments-media', ['authenticatedAs' => 3, 'json' => ['gif' => ['url' => $url]]]))->getStatusCode(), $url);
         }
 

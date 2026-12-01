@@ -3,7 +3,6 @@
 namespace Ernestdefoe\Moments\Api;
 
 use Ernestdefoe\Moments\Access;
-use Ernestdefoe\Moments\Entry;
 use Ernestdefoe\Moments\Feed;
 use Ernestdefoe\Moments\Presenter;
 use Ernestdefoe\Moments\Visibility;

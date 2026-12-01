@@ -10,7 +10,7 @@ use s9e\TextFormatter\Utils;
 
 /**
  * What a member writes goes through the forum's own formatter, the one posts
- * use: parsed on save into s9e XML (Markdown, BBCode, emoji, links and
+ * use: parsed on save into s9e XML (Markdown, BBCode, emoji, links and.
  * @mentions, whatever the forum has enabled) and rendered to safe HTML on
  * read. Nothing typed reaches a page any other way.
  */
