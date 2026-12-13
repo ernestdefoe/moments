@@ -73,7 +73,8 @@ final class IndexFixtures
      */
     public static function connection(string $extra): Connection
     {
-        $tmp = dirname((string) (new ReflectionClass(FlarumTestCase::class))->getFileName()).'/tmp';
+        // The same place flarum/testing keeps its install (UsesTmpDir): CI points it elsewhere.
+        $tmp = getenv('FLARUM_TEST_TMP_DIR_LOCAL') ?: getenv('FLARUM_TEST_TMP_DIR') ?: dirname((string) (new ReflectionClass(FlarumTestCase::class))->getFileName()).'/tmp';
         $config = (require $tmp.'/config.php')['database'];
 
         if ($config['driver'] === 'sqlite' && ! file_exists($config['database'])) {
