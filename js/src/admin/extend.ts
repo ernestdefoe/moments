@@ -24,11 +24,25 @@ export default [
       },
       default: 'public',
     }))
-    .setting(() => ({ setting: s('edit_window'), type: 'number', min: 0, label: t('settings.edit_window'), help: t('settings.edit_window_help') }))
-    .setting(() => ({ setting: s('flood_seconds'), type: 'number', min: 0, label: t('settings.flood_seconds') }))
+    .setting(() => ({
+      setting: s('edit_window'),
+      type: 'number',
+      min: 0,
+      max: 525600,
+      label: t('settings.edit_window'),
+      help: t('settings.edit_window_help'),
+    }))
+    .setting(() => ({ setting: s('flood_seconds'), type: 'number', min: 0, max: 3600, label: t('settings.flood_seconds') }))
     .setting(() => ({ setting: s('max_media'), type: 'number', min: 1, max: 10, label: t('settings.max_media') }))
-    .setting(() => ({ setting: s('image_max_kb'), type: 'number', min: 100, label: t('settings.image_max_kb') }))
-    .setting(() => ({ setting: s('video_max_mb'), type: 'number', min: 1, label: t('settings.video_max_mb'), help: t('settings.media_help') }))
+    .setting(() => ({ setting: s('image_max_kb'), type: 'number', min: 100, max: 51200, label: t('settings.image_max_kb') }))
+    .setting(() => ({
+      setting: s('video_max_mb'),
+      type: 'number',
+      min: 1,
+      max: 1024,
+      label: t('settings.video_max_mb'),
+      help: t('settings.media_help'),
+    }))
     .setting(() => ({ setting: s('voice_max_seconds'), type: 'number', min: 5, max: 900, label: t('settings.voice_max_seconds') }))
     .setting(() => ({ setting: s('giphy_key'), type: 'password', label: t('settings.giphy_key'), help: t('settings.giphy_key_help') }) as any)
     .setting(() => ({
