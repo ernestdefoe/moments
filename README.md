@@ -30,9 +30,11 @@ Discussions are for conversations. Moments are for everything smaller: a photo f
 
 ```
 composer require ernestdefoe/moments
+php flarum extension:enable ernestdefoe-moments
+php flarum cache:clear
 ```
 
-Then enable **Moments** in the admin panel and check its permissions.
+Enabling runs Moments' migrations. You can also enable **Moments** in the admin panel instead of the second command. Then check its permissions.
 
 ## Update
 
@@ -64,20 +66,20 @@ Your forum's editor is used to write moments, so Markdown, BBCode, emoji and ric
 Under **Moments** on the Permissions page:
 
 - **View moments**: guests by default.
-- **Post moments**, **Reply to moments**, **Add photos and video**, **Record voice notes**, **Add GIFs**: members by default.
-- **Moderate moments**: moderators. They can hide, delete and lock, see the Reported tab, and read followers-only moments so they can review reports. Nobody but its author ever sees an Only me moment.
+- **Post moments**, **Reply to moments**, **Add photos and video to moments**, **Record voice notes in moments**, **Add GIFs to moments**: members by default.
+- **Moderate moments (hide, lock, delete, see reports)**: moderators by default. They can hide, delete and lock, see the Reported tab, and read followers-only moments so they can review reports. Nobody but its author ever sees an Only me moment.
 
 Authors can always delete their own moments and lock replies on them. They can edit for as long as the edit window allows.
 
 ## Settings
 
-- **Show Moments in the side navigation.**
-- **Longest moment or reply**, 500 characters by default.
+- **Show Moments in the forum's side navigation.**
+- **Longest moment or reply (characters)**, 500 by default.
 - **Who sees a new moment by default.**
-- **Edit window** in minutes (0 for no limit).
-- **Seconds between one member's moments or replies**, 10 by default. Admins aren't limited.
-- **Photos, videos and GIFs per moment**, **largest photo**, **largest video**, **longest voice note**.
-- **GIPHY API key** and **highest GIF rating.** Create a free key at [developers.giphy.com](https://developers.giphy.com/). The key stays on your server: searches go through your forum.
+- **Minutes an author can edit a moment for**, 60 by default (0 lets authors edit at any time).
+- **Seconds between one member's moments or replies**, 10 by default. Anyone with core's **Reply multiple times without waiting** permission isn't limited (admins always have it).
+- **Photos, videos and GIFs per moment**, **Largest photo upload (KB)**, **Largest video upload (MB)**, **Longest voice note (seconds)**.
+- **GIPHY API key** and **Highest GIF rating.** Create a free key at [developers.giphy.com](https://developers.giphy.com/). The key stays on your server: searches go through your forum.
 
 ## Safe by design
 
@@ -98,9 +100,9 @@ Authors can always delete their own moments and lock replies on them. They can e
 
 **Followers only and the Following tab are missing.** Install and enable ianm/follow-users.
 
-**There's no GIF button.** Add a GIPHY key in the settings and check the Add GIFs permission.
+**There's no GIF button.** Add a GIPHY key in the settings and check the **Add GIFs to moments** permission.
 
-**There's no microphone button.** The browser doesn't support recording, the page isn't on HTTPS (browsers only allow the microphone on secure pages), or the group lacks Record voice notes.
+**There's no microphone button.** The browser doesn't support recording, the page isn't on HTTPS (browsers only allow the microphone on secure pages), or the group lacks **Record voice notes in moments**.
 
 **"Your browser didn't allow the microphone."** Allow it in the browser's site settings, then try again.
 
