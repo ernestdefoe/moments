@@ -14,12 +14,12 @@ return [
             $schema->create('moments_topics', function (Blueprint $table) {
                 $table->increments('id');
                 $table->string('name', 60);
-                $table->string('name_key', 60)->unique('moments_topics_key_unique');
+                $table->string('name_key', 60)->unique();
                 $table->unsignedInteger('moment_count')->default(0);
                 $table->timestamp('last_used_at')->nullable();
 
-                $table->index(['moment_count', 'last_used_at'], 'moments_topics_popular_idx');
-                $table->index('last_used_at', 'moments_topics_active_idx');
+                $table->index(['moment_count', 'last_used_at']);
+                $table->index('last_used_at');
             });
         }
 
@@ -29,7 +29,7 @@ return [
                 $table->unsignedInteger('topic_id');
 
                 $table->primary(['entry_id', 'topic_id']);
-                $table->index(['topic_id', 'entry_id'], 'moments_entry_topic_feed_idx');
+                $table->index(['topic_id', 'entry_id']);
 
                 $table->foreign('entry_id')->references('id')->on('moments_entries')->cascadeOnDelete();
                 $table->foreign('topic_id')->references('id')->on('moments_topics')->cascadeOnDelete();

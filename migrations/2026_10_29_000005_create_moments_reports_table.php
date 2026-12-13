@@ -16,8 +16,8 @@ return Migration::createTableIfNotExists('moments_reports', function (Blueprint 
     $table->text('detail')->nullable();
     $table->timestamp('created_at')->nullable();
 
-    $table->unique(['entry_id', 'user_id'], 'moments_reports_once');
-    $table->index('created_at', 'moments_reports_created_idx');
+    $table->unique(['entry_id', 'user_id']);
+    $table->index('created_at');
 
     $table->foreign('entry_id')->references('id')->on('moments_entries')->cascadeOnDelete();
     $table->foreign('user_id')->references('id')->on('users')->cascadeOnDelete();

@@ -10,16 +10,18 @@ use Illuminate\Database\Schema\Builder;
  */
 return [
     'up' => function (Builder $schema) {
-        if (in_array($schema->getConnection()->getDriverName(), ['mysql', 'mariadb'], true)) {
+        if (in_array($schema->getConnection()->getDriverName(), ['mysql', 'mariadb'], true)
+            && ! $schema->hasIndex('moments_entries', ['search_text'], 'fulltext')) {
             $schema->table('moments_entries', function (Blueprint $table) {
-                $table->fullText('search_text', 'moments_entries_search_fulltext');
+                $table->fullText('search_text');
             });
         }
     },
     'down' => function (Builder $schema) {
-        if (in_array($schema->getConnection()->getDriverName(), ['mysql', 'mariadb'], true)) {
+        if (in_array($schema->getConnection()->getDriverName(), ['mysql', 'mariadb'], true)
+            && $schema->hasIndex('moments_entries', ['search_text'], 'fulltext')) {
             $schema->table('moments_entries', function (Blueprint $table) {
-                $table->dropFullText('moments_entries_search_fulltext');
+                $table->dropFullText(['search_text']);
             });
         }
     },

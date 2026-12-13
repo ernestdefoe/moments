@@ -11,7 +11,7 @@ return Migration::createTableIfNotExists('moments_reactions', function (Blueprin
     $table->timestamp('created_at')->nullable();
 
     $table->primary(['entry_id', 'user_id']);
-    $table->index(['user_id', 'entry_id'], 'moments_reactions_user_idx');
+    $table->index(['user_id', 'entry_id']);
 
     $table->foreign('entry_id')->references('id')->on('moments_entries')->cascadeOnDelete();
     $table->foreign('user_id')->references('id')->on('users')->cascadeOnDelete();

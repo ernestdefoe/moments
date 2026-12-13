@@ -24,8 +24,8 @@ return Migration::createTableIfNotExists('moments_media', function (Blueprint $t
     $table->unsignedTinyInteger('position')->default(0);
     $table->timestamp('created_at')->nullable();
 
-    $table->index(['entry_id', 'position'], 'moments_media_entry_idx');
-    $table->index(['user_id', 'created_at'], 'moments_media_user_idx');
+    $table->index(['entry_id', 'position']);
+    $table->index(['user_id', 'created_at']);
 
     $table->foreign('entry_id')->references('id')->on('moments_entries')->cascadeOnDelete();
     $table->foreign('user_id')->references('id')->on('users')->cascadeOnDelete();

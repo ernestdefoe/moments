@@ -38,16 +38,16 @@ return Migration::createTableIfNotExists('moments_entries', function (Blueprint 
     $table->timestamp('created_at')->nullable();
 
     // The feeds: moments (parent_id null) newest first, by privacy, by author.
-    $table->index(['parent_id', 'id'], 'moments_entries_parent_idx');
-    $table->index(['privacy', 'parent_id', 'id'], 'moments_entries_privacy_idx');
-    $table->index(['user_id', 'parent_id', 'id'], 'moments_entries_user_idx');
-    $table->index(['audience_user_id', 'privacy'], 'moments_entries_audience_idx');
+    $table->index(['parent_id', 'id']);
+    $table->index(['privacy', 'parent_id', 'id']);
+    $table->index(['user_id', 'parent_id', 'id']);
+    $table->index(['audience_user_id', 'privacy']);
     // A moment's replies, and a thread's nested replies.
-    $table->index(['root_id', 'id'], 'moments_entries_root_idx');
-    $table->index(['thread_id', 'id'], 'moments_entries_thread_idx');
-    $table->index(['repost_of_id', 'user_id'], 'moments_entries_repost_idx');
-    $table->index('created_at', 'moments_entries_created_idx');
-    $table->index('hidden_at', 'moments_entries_hidden_idx');
+    $table->index(['root_id', 'id']);
+    $table->index(['thread_id', 'id']);
+    $table->index(['repost_of_id', 'user_id']);
+    $table->index('created_at');
+    $table->index('hidden_at');
 
     $table->foreign('user_id')->references('id')->on('users')->cascadeOnDelete();
     $table->foreign('root_id')->references('id')->on('moments_entries')->cascadeOnDelete();
