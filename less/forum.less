@@ -24,14 +24,14 @@
 
   .fa-magnifying-glass {
     position: absolute;
-    left: 11px;
+    inset-inline-start: 11px;
     top: 50%;
     transform: translateY(-50%);
     color: var(--muted-color);
     pointer-events: none;
   }
   .FormControl {
-    padding-left: 32px;
+    padding-inline-start: 32px;
   }
 }
 .MomentsPage-tabs {
@@ -70,7 +70,7 @@
   font-size: 0.85em;
   color: var(--muted-color);
   font-weight: bold;
-  margin-right: 2px;
+  margin-inline-end: 2px;
 }
 .MomentTopicChip {
   display: inline-block;
@@ -208,7 +208,7 @@
 .MomentComposer-detach {
   position: absolute;
   top: 4px;
-  right: 4px;
+  inset-inline-end: 4px;
   width: 22px;
   height: 22px;
   border-radius: 50%;
@@ -234,7 +234,7 @@
   display: flex;
   align-items: center;
   gap: 2px;
-  margin-right: auto;
+  margin-inline-end: auto;
 }
 .MomentComposer-tool {
   color: var(--primary-color);
@@ -272,7 +272,7 @@
 }
 .MomentComposer-count {
   min-width: 2ch;
-  text-align: right;
+  text-align: end;
   font-size: 0.85em;
   color: var(--muted-color);
 
@@ -321,7 +321,7 @@
 }
 .MomentVoiceRecorder-label {
   color: var(--muted-color);
-  margin-right: auto;
+  margin-inline-end: auto;
 }
 @keyframes MomentPulse {
   50% {
@@ -377,7 +377,7 @@
 .MomentGifPicker-credit {
   font-size: 11px;
   color: var(--muted-color);
-  text-align: right;
+  text-align: end;
   margin-top: 6px;
 }
 
@@ -417,8 +417,8 @@
   &--focus {
     background: var(--body-bg-shaded, var(--control-bg-light));
     border-radius: var(--border-radius);
-    padding-left: 8px;
-    padding-right: 8px;
+    padding-inline-start: 8px;
+    padding-inline-end: 8px;
   }
   &--repost {
     display: block;
@@ -465,7 +465,7 @@
 .MomentCard-time::before,
 .MomentCard-edited::before {
   content: '·';
-  margin-right: 6px;
+  margin-inline-end: 6px;
 }
 .MomentCard-badge {
   font-size: 11px;
@@ -481,7 +481,7 @@
   }
 }
 .MomentCard-menu {
-  margin-left: auto;
+  margin-inline-start: auto;
 
   .Button--icon {
     color: var(--muted-color);
@@ -497,7 +497,7 @@
   font-size: 13px;
   font-weight: bold;
   color: var(--muted-color);
-  padding-left: 40px;
+  padding-inline-start: 40px;
 
   a {
     color: var(--muted-color);
@@ -619,7 +619,7 @@
 }
 .MomentMedia-badge {
   position: absolute;
-  left: 8px;
+  inset-inline-start: 8px;
   bottom: 8px;
   font-size: 10px;
   font-weight: bold;
@@ -716,7 +716,8 @@
   display: flex;
   align-items: center;
   gap: 2px;
-  margin: 8px 0 0 -8px;
+  margin-block: 8px 0;
+  margin-inline: -8px 0;
   flex-wrap: wrap;
 
   .Button--link,
@@ -755,7 +756,7 @@
   gap: 1px;
 }
 .MomentReactions-count {
-  margin-left: 4px;
+  margin-inline-start: 4px;
 }
 .MomentReaction-emoji {
   font-size: 15px;
@@ -764,7 +765,7 @@
 .MomentReactionPicker {
   position: absolute;
   bottom: calc(100% + 4px);
-  left: 0;
+  inset-inline-start: 0;
   z-index: var(--zindex-dropdown);
   display: flex;
   gap: 2px;
@@ -829,12 +830,12 @@
   }
 }
 .MomentReply-children {
-  margin-left: 16px;
-  padding-left: 14px;
-  border-left: 2px solid var(--control-bg);
+  margin-inline-start: 16px;
+  padding-inline-start: 14px;
+  border-inline-start: 2px solid var(--control-bg);
 }
 .MomentReply-composer {
-  margin-left: 44px;
+  margin-inline-start: 44px;
 }
 
 // ── Lightbox ────────────────────────────────────────────────────────────────
@@ -872,8 +873,9 @@
 }
 .MomentLightbox-close {
   top: 12px;
-  right: 12px;
+  inset-inline-end: 12px;
 }
+// Previous and next stay left and right in both directions: the arrow keys and swipes are physical.
 .MomentLightbox-nav--prev {
   left: 8px;
   top: 50%;
@@ -981,18 +983,18 @@
   .MomentCard-actions {
     justify-content: space-between;
     flex-wrap: nowrap;
-    margin-right: 0;
+    margin-inline-end: 0;
   }
   // Icons alone on a phone; counts stay.
   .MomentAction--word .Button-label {
     display: none;
   }
   .MomentReply-children {
-    margin-left: 6px;
-    padding-left: 10px;
+    margin-inline-start: 6px;
+    padding-inline-start: 10px;
   }
   .MomentReply-composer {
-    margin-left: 0;
+    margin-inline-start: 0;
   }
   .MomentMedia-grid--carousel .MomentMedia-cell {
     flex-basis: 88%;
@@ -1012,4 +1014,9 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+// Back and next arrows follow the reading direction on right-to-left forums.
+:dir(rtl) .MomentPage-back .fa-arrow-left {
+  transform: scaleX(-1);
 }
