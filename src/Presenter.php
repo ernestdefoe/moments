@@ -29,7 +29,8 @@ class Presenter
         protected Visibility $visibility,
         protected Access $access,
         protected SlugManager $slugs,
-        protected UrlGenerator $url
+        protected UrlGenerator $url,
+        protected Pictures $pictures
     ) {
     }
 
@@ -167,7 +168,7 @@ class Presenter
             'attributes' => [
                 'username' => $user->username,
                 'displayName' => $user->display_name,
-                'avatarUrl' => $user->avatar_url,
+                'avatarUrl' => $this->pictures->of($user),
                 'slug' => $driver->toSlug($user),
             ],
         ], $this->users));

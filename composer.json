@@ -41,7 +41,8 @@
         "fof/upload": "Photos and video in moments are stored by FoF Upload.",
         "ianm/follow-users": "A Following feed and Followers-only moments.",
         "flarum/realtime": "New moments arrive without a refresh.",
-        "fof/forum-widgets-core": "Moments widgets for FoF Forum Widgets."
+        "fof/forum-widgets-core": "Moments widgets for FoF Forum Widgets.",
+        "ianm/gravatar": "Moments show the same Gravatar pictures as the rest of the forum."
     },
     "autoload": {
         "psr-4": {
@@ -71,7 +72,8 @@
                 "fof/upload",
                 "ianm/follow-users",
                 "fof/forum-widgets-core",
-                "fof/seo"
+                "fof/seo",
+                "ianm/gravatar"
             ]
         }
     },
@@ -81,7 +83,8 @@
         "flarum/mentions": "^2.0",
         "flarum/phpstan": "^2.0",
         "flarum/testing": "^2.0",
-        "ianm/follow-users": "^2.0"
+        "ianm/follow-users": "^2.0",
+        "ianm/gravatar": "^2.0"
     },
     "config": {
         "sort-packages": true

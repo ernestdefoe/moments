@@ -18,6 +18,7 @@ use ErnestDefoe\Moments\Content\MomentDocument;
 use ErnestDefoe\Moments\Entry;
 use ErnestDefoe\Moments\Media\Storage;
 use ErnestDefoe\Moments\Notification;
+use ErnestDefoe\Moments\Pictures;
 use ErnestDefoe\Moments\Seo\MomentPage;
 use ErnestDefoe\Moments\Throttle;
 use ErnestDefoe\Moments\Visibility;
@@ -116,6 +117,8 @@ return [
         }),
 
     (new Extend\Conditional())
+        // Members' pictures follow the Gravatar extension's settings.
+        ->whenExtensionEnabled('ianm-gravatar', fn () => [new Pictures()])
         ->whenExtensionEnabled('fof-seo', fn () => [
             (new \FoF\Seo\Extend\SEO())->addExtender('ernestdefoe-moments', MomentPage::class),
         ]),

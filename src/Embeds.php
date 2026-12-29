@@ -27,7 +27,8 @@ class Embeds
         protected UrlGenerator $url,
         protected SlugManager $slugs,
         protected Content $content,
-        protected Visibility $visibility
+        protected Visibility $visibility,
+        protected Pictures $pictures
     ) {
     }
 
@@ -159,7 +160,7 @@ class Embeds
                     'type' => 'user',
                     'title' => $user->display_name,
                     'username' => $user->username,
-                    'avatarUrl' => $user->avatar_url,
+                    'avatarUrl' => $this->pictures->of($user),
                 ];
                 $cards['u:'.$user->username] = $card;
                 $cards['u:'.$user->id] = $card;
@@ -174,7 +175,7 @@ class Embeds
                     'type' => 'moment',
                     'title' => $entry->user?->display_name,
                     'excerpt' => Str::limit($this->content->plain($entry->content), 160),
-                    'avatarUrl' => $entry->user?->avatar_url,
+                    'avatarUrl' => $this->pictures->of($entry->user),
                 ];
             }
         }
